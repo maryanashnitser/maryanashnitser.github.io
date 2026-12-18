@@ -35,6 +35,36 @@
 }
     .art-grid img:hover { opacity: 0.85; }
 
+.top-photos {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.top-photos figure {
+  width: calc(50% - 0.5rem);
+  margin: 0;
+}
+
+.top-photos img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.top-photos figcaption {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .top-photos img { max-width: calc(50% - 0.5rem); max-height: 200px; }
+}
+
+
     @media (max-width: 768px) {
       .art-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -62,10 +92,29 @@
 
 
   <main>
+
     <div class="page-header">
       <h1>Creative Work & Personal Projects</h1>
 
     </div>
+
+  <div class="top-photos">
+  <figure>
+    <img src="images/collage1.jpg" alt="" />
+    <figcaption> 
+      <p>One thing that I've found myself doing constantly is creating collages in the places that I 
+      live. The one above is a compilation of my own work and, to the right, is part of a wall 
+      covered entirely in New Yorker magazine clippings. </p>
+      
+      <p>Below, I've attempted to create a sort of digital collage of recent work. I hope to continue
+      updating this page as I go. If there is anything that you are interested in learning more about 
+      or seeing more of, please reach out to me via the contact page. </p>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="images/collage2.jpg" alt="" />
+  </figure>
+  </div>
 
   <div class="art-grid">
     <img src="images/art1.png" alt="" />
@@ -82,8 +131,8 @@
     <img src="images/art10.jpg" alt="" />
     <img src="images/art2.png" alt="" />
     <img src="images/art3.png" alt="" />
-
-  
+    <img src="images/art14.jpg" alt="" />
+    <img src="images/art15.jpg" alt="" />
   </div>
 
 </main>
