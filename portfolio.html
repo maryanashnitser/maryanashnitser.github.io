@@ -135,6 +135,24 @@
     @media (max-width: 768px) {
       .projects--slider .project-card img { height: 220px; }
     }
+    
+.projects--side-by-side {
+  columns: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.projects--side-by-side .project-card {
+  margin-bottom: 0;
+}
+
+.projects--side-by-side .project-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
   </style>
 </head>
@@ -232,6 +250,30 @@
       </div>
     </div>
 
+<p class="section-label">Web Mapping and Interactive Tools</p>
+
+<div class="projects projects--side-by-side">
+  <div class="project-card">
+    <a href="https://experience.arcgis.com/experience/8a5083f0ef284e3490630a2a965fb5e2" target="_blank">
+      <img src="images/web1.jpg" alt="" />
+    </a>
+  </div>
+  <div class="project-card">
+    <a href="https://storymaps.arcgis.com/stories/87c0abb3c14240eeb0a3cd5b9a424dcf" target="_blank">
+      <img src="images/webmap2.jpg" alt="" />
+    </a>
+  </div>
+    <div class="project-card">
+    <a href="https://www.birdcount.org/community-map/" target="_blank">
+      <img src="images/webmap3.jpg" alt="" />
+    </a>
+  </div>
+    <div class="project-card">
+    <a href="https://survey123.arcgis.com/share/c21eee0a43a44f5f8ec98fe536c88166" target="_blank">
+      <img src="images/webmap4.jpg" alt="" />
+    </a>
+  </div>
+</div>
     
     <p class="section-label">30 Day Map Challenge - November 2026</p>
 
