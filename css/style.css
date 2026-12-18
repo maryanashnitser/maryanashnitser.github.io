@@ -352,3 +352,36 @@ RESPONSIVE TO SCREEN SIZE
     font-size: 0.8rem;
   }
 }
+
+/* ----------------------------------------------------------------
+SCROLL BEHAVIOR AND JUMP LINKS
+---------------------------------------------------------------- */
+/* ----------------------------------------------------------------
+SCROLL BEHAVIOR AND JUMP LINKS
+---------------------------------------------------------------- */
+.section-label {
+  scroll-margin-top: 9rem;
+}
+
+.jump-links {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 90;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  margin-bottom: 2rem;
+  background: var(--color-bg);
+}
+
+@media (max-width: 768px) {
+  .jump-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    scrollbar-width: none;
+  }
+  .jump-links a { flex: 0 0 auto; }
+}
